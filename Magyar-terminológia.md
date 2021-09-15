@@ -1,7 +1,10 @@
 # Böngésző
 
+Firefox magyar fordítási terminológia követendő, az asztali terminológiában alkalmazott kifejezések (ablak, fül pld.) helyett a mobilon érvényes szavakat kell használni (lap)
+
 * Lapok/fülek - lapok
 * Ablak - lap/böngészőlap
+* Privát böngészés - Inkognitó mód
 
 # Általános
 * app/alkalmazás - alkalmazás
