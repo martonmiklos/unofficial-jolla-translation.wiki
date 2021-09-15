@@ -5,6 +5,7 @@ Firefox magyar fordítási terminológia követendő, az asztali terminológiáb
 * Lapok/fülek - lapok
 * Ablak - lap/böngészőlap
 * Privát böngészés - Inkognitó mód
+* Kezdő oldal/kezdőlap - Kezdőlap
 
 # Általános
 * app/alkalmazás - alkalmazás
