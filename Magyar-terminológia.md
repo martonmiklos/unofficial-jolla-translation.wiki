@@ -2,14 +2,15 @@
 
 Firefox magyar fordítási terminológia követendő, az asztali terminológiában alkalmazott kifejezések (ablak, fül pld.) helyett a mobilon érvényes szavakat kell használni (lap)
 
-* Lapok/fülek - **lapok**
-* Ablak/lap - **böngészőlap**
-* Privát böngészés - **Inkognitó mód**
-* Kezdő oldal - **Kezdőlap**
-* Weblap/webhely - **weboldal**
+* lapok/fülek - **lapok**
+* ablak/lap/böngészőlap - **böngészőlap**
+* privát böngészés/inkognitó mód - **inkognitó mód**
+* kezdő oldal/kezdőlap - **kezdőlap**
+* weblap/webhely - **weboldal**
 
 
 # Általános
 * app/alkalmazás - **alkalmazás**
 * Android app - **Android alkalmazás**
-* Eszköz/készülék - **készülék**
+* eszköz/készülék - **készülék**
+* nyilvános/publikus - **publikus**
