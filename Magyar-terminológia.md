@@ -12,4 +12,4 @@ Firefox magyar fordítási terminológia követendő, az asztali terminológiáb
 # Általános
 * app/alkalmazás - **alkalmazás**
 * Android app - **Android alkalmazás**
-* Eszköz/készülék - 
+* Eszköz/készülék - készülék
